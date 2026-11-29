@@ -4,7 +4,7 @@ A small studio roster kept in this browser: pin a person with a name, a role and
 Collaborator, Available), search the roster, remove someone. The roster is saved in `localStorage` on this device
 only.
 
-Live: https://team.bookchaowalit.com (deployed by Vercel CLI; it can lag `main`, see `PRODUCT.md`).
+Live: https://team.bookchaowalit.com (Vercel project Git-linked to `main`, a push to `main` starts a deploy; see `PRODUCT.md`).
 
 ## What it does not do
 

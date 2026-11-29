@@ -32,11 +32,10 @@ A portfolio visitor (or the owner) who wants a quick private list of people, the
 ## Live URL and deploy state
 
 - Live: https://team.bookchaowalit.com (HTTP 200 on 2026-10-23).
-- The Vercel project `bookchaowalit-team-frontend` is deployed only by CLI. Its last production deploy is the CVE
-  patch (2026-10-23, CLI, commit 50c4766). Its Git link names the old repository `bookchaowalit/bookchaowalit-team-frontend`,
-  so a push to `main` does not deploy: the L2 work (tests, Sentry, lib store, truthful MCP route) stays undeployed
-  until the owner reconnects Vercel Git to this repository (owner action D9). `NEXT_PUBLIC_SENTRY_DSN` is already set
-  on the Vercel project (Sentry project `community-team-web`, org `personal-yu0`).
+- The Vercel project `bookchaowalit-team-frontend` is Git-linked to this repository with production branch `main`, so
+  a push to `main` deploys (verified 2026-11-28 via the Vercel API). Production was at `main` HEAD 67d4122 on that
+  date (that deploy was a Vercel CLI redeploy of `main`; later pushes deploy through the Git link). CI and the Vercel deploy run separately. `NEXT_PUBLIC_SENTRY_DSN` is already
+  set on the Vercel project (Sentry project `community-team-web`, org `personal-yu0`).
 
 ## Boundaries
 
